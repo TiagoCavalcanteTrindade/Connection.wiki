@@ -1,0 +1,10 @@
+These're the methods of **Connection** that use **MySQLi**:
+* [__construct]()
+* [close]()
+* [select]()
+* [count]()
+* [insert]()
+* [create]()
+* [drop]()
+* [truncate]()
+* [delete]()
