@@ -1,4 +1,4 @@
-The `select` method of the classes `Connection\MySQL` and `Connection\SQLite` is te following:
+The `select` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
 ```php
 select(string $from, string $what = '*', string $where = null) : object
 ```
