@@ -6,7 +6,9 @@ The `nextResult` method of the class `Connection\SQLite` is the following:
 ```php
 nextResult(\SQLite3Result $result)
 ```
-This function return the next row of a SQL query, this is also necessary if you query have 1 row.
+This function return the next row of a SQL query, this is also necessary if you query have 1 row.  
+It receives 1 param.  
+**1<sup>st</sup> param** the `result` that you're selecting the next result.
 ## Samples
 Select the `text` column of all rows of the table `test` in the database `database.sqlite3`:
 ```php
