@@ -8,8 +8,9 @@ nextResult(\SQLite3Result $result)
 ```
 This function return the next row of a SQL query, this is also necessary if you query have 1 row.
 ## Samples
-Select all rows of the database `database.sqlite3`:
+Select the `text` column of all rows of the table `test` in the database `database.sqlite3`:
 ```php
+require_once 'ENV.php';
 # require_once 'Connection/src/databases/SQLite.php';
 $response = [];
 
@@ -24,5 +25,6 @@ $connection->close();
 
 echo json_encode($response);
 ```
+**Warning:** don't forget to add the const DATABASE in the file `ENV.php`.
 ## Antipatterns
 * Don't use `$res = $connection->nextResult($result)`.
