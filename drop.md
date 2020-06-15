@@ -2,5 +2,5 @@ The `drop` method of the classes `Connection\MySQL` and `Connection\SQLite` is t
 ```php
 drop(string $table) : void
 ```
-It receives 1 param.
+It receives 1 param.  
 **1<sup>st</sup> param** the `table` that you want to delete.
