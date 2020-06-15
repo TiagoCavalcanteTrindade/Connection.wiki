@@ -8,3 +8,4 @@ It receives 1 to 3 params.
 **3<sup>rd</sup> param** the `SQL filter` that you want to use (SQL WHERE).  
 ## Antipatterns
 * Don't put the 2<sup>nd</sup> param, or put it with the value `'*'`.
+* Don't name the result var with `$result`.
