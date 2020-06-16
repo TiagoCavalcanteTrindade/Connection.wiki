@@ -2,7 +2,7 @@
 * Constructors
   * [MySQL](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/MySQL-constructor)
   * [SQLite](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/SQLite-constructor)
-* Methods
+* SQL Methods
   * [select](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/select)
   * [count](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/count)
   * [insert](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/insert)
@@ -11,5 +11,7 @@
   * [truncate](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/truncate)
   * [delete](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/delete)
 * [Prevent SQL injection](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Prevent-SQL-injection)
+* Other methods
+  * [affectedRows](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/affectedRows)
   * [prevent](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prevent)
   * [prepare](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prepare)
