@@ -8,4 +8,19 @@ It receives 0 to 4 params.
 **3<sup>rd</sup> param** the `password` of the MySQL, usually is a empty string.  
 **4<sup>th</sup> param** the `database's name` of the MySQL.
 ## Antipatterns
-* Put the params of the constructor in the constructor, the preferable is put in the file `ENV.php` and require this file in the main file.
+* Put the params of the constructor in the constructor, the preferable is put in the file `.env.php` and require this file in the main file.
+`.env.php` e.g. for `MySQL` class:
+```php
+<?php
+	putenv('host=localhost');
+	putenv('user=root');
+	putenv('password=');
+	putenv('database=database');
+?>
+```
+`.env.php` e.g. for `SQLite` class:
+```php
+<?php
+	putenv('database=databases/database.sqlite3');
+?>
+```
