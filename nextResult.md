@@ -12,7 +12,7 @@ It receives 1 param.
 ## Samples
 Select the `text` column of all rows of the table `test` in the database `database.sqlite3`:
 ```php
-require_once 'ENV.php';
+require_once '.env.php';
 # require_once 'Connection/src/databases/SQLite.php';
 $response = [];
 
@@ -27,6 +27,6 @@ $connection->close();
 
 echo json_encode($response);
 ```
-**Warning:** don't forget to add the const DATABASE in the file `ENV.php`.
+**Warning:** don't forget to add the const DATABASE in the file `.env.php`.
 ## Antipatterns
 * Don't use `$res = $connection->nextResult($result)`.
