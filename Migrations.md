@@ -35,3 +35,7 @@ And if you want to rollback the `migration` run the command below:
 ```bash
 composer exec connection back posts
 ```
+
+## Commom issues
+* `Script connection handling the __exec_command event returned with error code 255`
+  This error occurs because the option that you selected isn't valide or a option is missing.
