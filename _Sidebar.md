@@ -13,6 +13,7 @@
   * [delete](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/delete)
 * Other methods
   * [affectedRows](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/affectedRows)
+  * [nextResult](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/nextResult)
 * [Prevent SQL injection](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Prevent-SQL-injection)
   * [prevent](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prevent)
   * [prepare](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prepare)
