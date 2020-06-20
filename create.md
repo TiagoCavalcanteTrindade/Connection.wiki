@@ -20,5 +20,8 @@ $connection->create('posts', [
 	'title' => 'TEXT',
 	'text' => 'TEXT'
 ]);
+
+# close the connection (necessary for security)
+$connection->close();
 ```
 **Warning:** don't forget to add the const DATABASE in the file `.env.php`.
