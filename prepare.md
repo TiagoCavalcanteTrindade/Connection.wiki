@@ -41,3 +41,22 @@ If you want to do a `TRUNCATE` the other params (there'll be 1 other param) will
 If you want to do a `DELETE` the other params (there'll be 2 other params) will be the following:  
 **2<sup>nd</sup> param** the `table` that you're deleting from.  
 **3<sup>rd</sup> param** the `SQL filter` that you want to use (SQL WHERE).
+
+## Samples
+```php
+# requires
+require 'vendor/autoload.php';
+require '.env.php';
+
+# connect in the database
+$connection = new Connection\SQLite();
+
+# prepare a select from `posts`
+$result = $connection->prepare(Connection\queryTypes::INSERT, 'posts', 'title, text', 'title="foo", text=:text');
+$result->bindValue(':text', 'Hello, \'world!\'');
+$result execute();
+
+# close the connection (necessary for security)
+$connection->close();
+```
+**Warning**: don't forget to add the const DATABASE in the file `.env.php`.
