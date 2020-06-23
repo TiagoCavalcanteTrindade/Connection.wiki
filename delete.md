@@ -1,4 +1,4 @@
-The `delete` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `delete` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 delete(string $table, string $where) : void
 ```
