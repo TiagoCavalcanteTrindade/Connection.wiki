@@ -18,12 +18,3 @@ It receives 0 to 4 params.
   	putenv('database=database');
   ?>
   ```
-  `.env.php` e.g. for `SQLite` class:
-  ```php
-  <?php
-  	putenv('database=databases/database.sqlite3');
-  ?>
-  ```
-* Don't name the file of the `SQLite` database as `database.sqlite3`.
-* Don't use the extension `sqlite3` for the `SQLite` database file.
-* Don't put the `SQLite` databases file in the folder `databases`.
