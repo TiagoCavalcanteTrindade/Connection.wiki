@@ -1,4 +1,4 @@
-The `drop` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `drop` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 drop(string $table) : void
 ```
