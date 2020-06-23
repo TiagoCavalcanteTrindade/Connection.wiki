@@ -16,4 +16,5 @@
   * [nextResult](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/nextResult)
 * [Prevent SQL injection](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Prevent-SQL-injection)
   * [prevent](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prevent)
+* [Migrations](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Migrations)
   * [prepare](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prepare)
