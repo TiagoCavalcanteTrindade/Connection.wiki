@@ -1,4 +1,4 @@
-The `insert` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `insert` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 insert(string $table, string $what, string $values) : void
 ```
