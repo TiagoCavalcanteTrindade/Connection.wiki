@@ -35,4 +35,10 @@ echo json_encode($response);
 ```
 **Warning:** don't forget to add the const DATABASE in the file `.env.php`.
 ## Antipatterns
-* Don't use `$res = $connection->nextResult($result)` if you're using MySQL or .
+* Don't use `$res = $connection->nextResult($result)` if you're using `MySQL` or `SQLite`.
+* If you're using `PgSQL` put the result of the select in a var (doesn't use the code bellow:
+  ```php
+  foreach ($this->connection->select('test') as $res)
+	$results[] = $res['text'];
+  ```
+  )
