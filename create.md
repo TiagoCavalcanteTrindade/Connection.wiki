@@ -1,4 +1,4 @@
-The `create` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `create` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 create(string $table, array $columns) : void
 ```
