@@ -1,4 +1,4 @@
-The `count` of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `count` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 count(string $from, string $what = '*', string $where = null) : object
 ```
