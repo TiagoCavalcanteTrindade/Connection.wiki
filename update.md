@@ -1,4 +1,4 @@
-The select method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `update` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 update(string $from, string $what, string $where = null) : void
 ```
