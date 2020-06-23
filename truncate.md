@@ -1,4 +1,4 @@
-The `truncate` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `truncate` method of the classes `Connection\MySQL`, `Connection\PgSQL` and `Connection\SQLite` is the following:
 ```php
 truncate(string $table) : void
 ```
