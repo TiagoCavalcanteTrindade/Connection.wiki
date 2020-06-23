@@ -9,6 +9,12 @@ nextResult(\SQLite3Result $result)
 This function return the next row of a SQL query, this is also necessary if you query have 1 row.  
 It receives 1 param.  
 **1<sup>st</sup> param** the `result` that you're selecting the next result.
+
+**Warning**: the class `PgSQL` doesn't have a nextResult method, its equivalent is:
+```php
+foreach ($this->connection->select('test') as $res)
+	$results[] = $res['text'];
+```
 ## Samples
 Select the `text` column of all rows of the table `test` in the database `database.sqlite3`:
 ```php
@@ -29,4 +35,4 @@ echo json_encode($response);
 ```
 **Warning:** don't forget to add the const DATABASE in the file `.env.php`.
 ## Antipatterns
-* Don't use `$res = $connection->nextResult($result)`.
+* Don't use `$res = $connection->nextResult($result)` if you're using MySQL or .
