@@ -19,3 +19,7 @@
   * [prevent](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prevent)
   * [prepare](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prepare)
 * [Migrations](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Migrations)
+  * [Binary](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Binary)
+  * Class
+    * [run]()
+    * [back]()
