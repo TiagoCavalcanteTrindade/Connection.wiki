@@ -10,6 +10,7 @@ It receives 1 to 3 params.
 ```php
 $connection->select('posts', 'title');
 ```
+See other samples [here](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/nextResult#Samples)
 ## Antipatterns
 * Don't put the 2<sup>nd</sup> param, or put it with the value `'*'`.
 * Don't name the result var with `$result`.
