@@ -11,5 +11,8 @@ See [run](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/run) and [b
 ## Difference between binary and class
 Use will use the binary when you aren't executing the migrations inside `tests` and the class is for when you're executing the migrations inside `tests`
 
+## Warnings
+* This is the **unique** place that the connection is closed automatically.
+
 ## Antipatterns
 * Don't put the migrations in the folder `migration`
