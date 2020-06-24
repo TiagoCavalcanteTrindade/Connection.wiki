@@ -21,5 +21,5 @@
 * [Migrations](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Migrations)
   * [Binary](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Binary)
   * Class
-    * [run]()
-    * [back]()
+    * [run](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/run)
+    * [back](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/back)
