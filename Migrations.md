@@ -6,7 +6,7 @@ The `migrations` is a `design pattern` that you isolate the creation of the tabl
 ## [Binary](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Binary)
 
 ## Class
-See [run]() and [back]()
+See [run](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/run) and [back](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/back)
 
 ## Difference between binary and class
 Use will use the binary when you aren't executing the migrations inside `tests` and the class is for when you're executing the migrations inside `tests`
