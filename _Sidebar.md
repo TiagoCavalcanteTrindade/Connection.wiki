@@ -1,6 +1,6 @@
 * [Home](https://github.com/TiagoCavalcanteTrindade/Connection/wiki)
 * Constructors
-  * [MySQL](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/MySQL-constructor)
+  * [MySQL/MariaDB](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/MySQL-constructor)
   * [PgSQL](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/PgSQL-constructor)
   * [SQLite](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/SQLite-constructor)
 * SQL Methods
