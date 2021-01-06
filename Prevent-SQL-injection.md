@@ -1,1 +1,0 @@
-To prevent SQL injection in the class `Connection\MySQL` you need to use the method [prevent](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prevent) and to prevent SQL injection in the class `Connection\SQLite` you need to use [prepared queries](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/prepare).
