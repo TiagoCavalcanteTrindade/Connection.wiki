@@ -8,9 +8,7 @@ Don't forget to put this method before of your file's end.
 
 ## Samples
 * ```php
-  <?php
-  	$connection->close();
-  ?>
+  $connection->close();
   ```
 
 ## Antipatterns
