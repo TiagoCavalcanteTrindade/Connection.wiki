@@ -7,9 +7,9 @@ It receives 2 params.
 **2<sup>nd</sup> param** the `table's columns` that you're creating.
 
 ## Samples
-```php
-$connection->create('posts', [
-	'title' => 'TEXT',
-	'text' => 'TEXT'
-]);
-```
+* ```php
+  $connection->create('posts', [
+  	'title' => 'TEXT',
+  	'text' => 'TEXT'
+  ]);
+  ```
