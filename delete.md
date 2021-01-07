@@ -7,6 +7,6 @@ It receives 2 params.
 **2<sup>nd</sup> param** the `SQL filter` that you want to use (SQL WHERE).
 
 ## Samples
-```php
-$connection->delete('posts', [['=', 'title', 'Test']]);
-```
+* ```php
+  $connection->delete('posts', [['=', 'title', 'Test']]);
+  ```
