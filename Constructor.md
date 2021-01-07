@@ -6,7 +6,5 @@ It receives 0 params.
 
 ## Samples
 * ```php
-  <?php
-  	$connection = new Connection\Connection()
-  ?>
+  $connection = new Connection\Connection();
   ```
