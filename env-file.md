@@ -8,43 +8,43 @@
   * `PgSQL`: *host*, *port*, *user* and *password*
 
 ## Samples
-`MySQL`:
-```php
-<?php
-	putenv('name=MysQL');
-	putenv('database=tests');
-	putenv('host=127.0.0.1');
-	putenv('port=3306');
-	putenv('user=root');
-	putenv('password=');
-?>
-```
-`MariaDB`:
-```php
-<?php
-	putenv('name=MySQL');
-	putenv('database=tests');
-	putenv('host=127.0.0.1');
-	putenv('port=3306');
-	putenv('user=tiago');
-	putenv('password=');
-?>
-```
-`PgSQL`:
-```php
-<?php
-	putenv('name=PgSQL');
-	putenv('database=tests');
-	putenv('host=127.0.0.1');
-	putenv('port=5432');
-	putenv('user=postgres');
-	putenv('password=');
-?>
-```
-`SQLite`:
-```php
-<?php
-	putenv('name=SQLite');
-	putenv('database=database.sqlite3');
-?>
-```
+* `MySQL`:
+  ```php
+  <?php
+  	putenv('name=MysQL');
+  	putenv('database=tests');
+  	putenv('host=127.0.0.1');
+  	putenv('port=3306');
+  	putenv('user=root');
+  	putenv('password=');
+  ?>
+  ```
+* `MariaDB`:
+  ```php
+  <?php
+  	putenv('name=MySQL');
+  	putenv('database=tests');
+  	putenv('host=127.0.0.1');
+  	putenv('port=3306');
+  	putenv('user=tiago');
+  	putenv('password=');
+  ?>
+  ```
+* `PgSQL`:
+  ```php
+  <?php
+  	putenv('name=PgSQL');
+  	putenv('database=tests');
+  	putenv('host=127.0.0.1');
+  	putenv('port=5432');
+  	putenv('user=postgres');
+  	putenv('password=');
+  ?>
+  ```
+* `SQLite`:
+  ```php
+  <?php
+  	putenv('name=SQLite');
+  	putenv('database=database.sqlite3');
+  ?>
+  ```
