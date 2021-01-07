@@ -8,6 +8,6 @@ It receives 2 to 3 params.
 **3<sup>rd</sup> param** the `SQL filter` that you want to use (SQL WHERE).
 
 ## Samples
-```php
-$connection->update('posts', [['=', 'title', 'bar']], [['=', 'text', 'foo']]);
-```
+* ```php
+  $connection->update('posts', [['=', 'title', 'bar']], [['=', 'text', 'foo']]);
+  ```
