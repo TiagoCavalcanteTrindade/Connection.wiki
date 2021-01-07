@@ -8,6 +8,6 @@ It receives 3 params.
 **3<sup>rd</sup> param** the `values` that you're inserting.
 
 ## Samples
-```php
-$connection->insert('posts', ['title', 'text'], ['foo', 'bar']);
-```
+* ```php
+  $connection->insert('posts', ['title', 'text'], ['foo', 'bar']);
+  ```
