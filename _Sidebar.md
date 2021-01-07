@@ -3,6 +3,7 @@
   * [MySQL/MariaDB](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/MySQL-constructor)
   * [PgSQL](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/PgSQL-constructor)
   * [SQLite](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/SQLite-constructor)
+* [Closer](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Closer)
 * SQL Methods
   * [select](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/select)
   * [count](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/count)
