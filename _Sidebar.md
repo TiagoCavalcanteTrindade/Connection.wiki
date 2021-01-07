@@ -1,5 +1,7 @@
 * [Home](https://github.com/TiagoCavalcanteTrindade/Connection/wiki)
+* [Constructor](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Constructor)
 * [Closer](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Closer)
+* [env file](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/env-file)
 * SQL Methods
   * [select](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/select)
   * [count](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/count)
