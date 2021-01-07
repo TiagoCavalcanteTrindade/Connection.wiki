@@ -9,13 +9,18 @@ It receives 1 to 3 params.
 
 ## Samples
 * ```php
-  $connection->select('posts', ['title']);
+  foreach ($connection->select('posts', ['title']) as $result) {
+      echo $result['title'];
+  }
   ```
 * ```php
   # select the post where or
   # * the title is equal to LATEST
   # * its title contains the word `searching` and its body contain the word `searching`
-  $connection->select('posts', ['title', 'body'], [['=', 'title', 'LATEST'], 'OR', ['LIKE', 'title', 'searching'], 'AND', ['LIKE', 'body', 'searching']]);
+  foreach ($connection->select('posts', ['title', 'body'], [['=', 'title', 'LATEST'], 'OR', ['LIKE', 'title', 'searching'], 'AND', ['LIKE', 'body', 'searching']] as $result) {
+      echo $result['title'];
+      echo $result['body'];
+  }
   ```
 
 ## Antipatterns
