@@ -1,6 +1,6 @@
 The `delete` method is the following:
 ```php
-delete(string $table, string $where) : void
+delete(string $table, array $where) : void
 ```
 It receives 2 params.  
 **1<sup>st</sup> param** the `table` that you're deleting from.  
@@ -8,5 +8,5 @@ It receives 2 params.
 
 ## Samples
 ```php
-$connection->delete('posts', 'title="Test"');
+$connection->delete('posts', [['=', 'title', 'Test']]);
 ```
