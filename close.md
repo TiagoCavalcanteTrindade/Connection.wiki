@@ -1,4 +1,4 @@
-The `close` method of the classes `Connection\MySQL` and `Connection\SQLite` is the following:
+The `close` method is the following:
 ```php
 close() : void
 ```
