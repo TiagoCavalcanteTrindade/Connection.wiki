@@ -10,10 +10,14 @@ It has:
 
 ## Samples
 * ```php
-  $connection->table('sample')
+  $rows = $connection->table('sample')
   	->select()
   	->what(['*'])
   	->run();
+  
+  foreach ($rows as $row) {
+  	echo $row['name'] . ':' . $row['email'];
+  }
   ```
 * ```php
   $connection->table('sample')
