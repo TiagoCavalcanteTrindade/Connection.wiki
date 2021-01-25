@@ -2,7 +2,7 @@
 * [Constructor](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Constructor)
 * [Closer](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Closer)
 * [env file](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/env-file)
-* SQL Methods
+* [SQL Methods](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/SQL-methods)
   * [count](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/count)
   * [create](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/create)
   * [delete](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/delete)
