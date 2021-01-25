@@ -6,7 +6,7 @@ It has:
 
 ## Samples
 * ```php
-  $connection->table('test')
+  $connection->table('sample')
   	->delete()
   	->where([['=', 'id',  1]])
   	->run();
