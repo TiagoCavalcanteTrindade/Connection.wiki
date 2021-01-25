@@ -1,4 +1,5 @@
-The `truncate` method delete all rows from a table.  
+The `truncate` method delete all rows from a table.
+
 It has:
 * the run method, which delete the rows
 
