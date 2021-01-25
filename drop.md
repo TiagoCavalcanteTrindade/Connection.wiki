@@ -1,4 +1,5 @@
-The `drop` method drop a table.  
+The `drop` method drop a table.
+
 It has:
 * the `run` method, which drop the table
 
