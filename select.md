@@ -1,27 +1,25 @@
-The `select` method is the following:
-```php
-select(string $from, array $what = ['*'], array $where = []) : array
-```
-It receives 1 to 3 params.  
-**1<sup>st</sup> param** the `table` that you're selecting from.  
-**2<sup>nd</sup> param** the `rows` that you're selecting.  
-**3<sup>rd</sup> param** the `filter` that you want to use.
+The `select` method return zero or more rows from a table.  
+It has:
+* the following **required** cascading methods:
+  * `what(array $what)`: receives an array of which columns return
+* the following **optional** cascading methods:
+  * `where(array $where)`: receives the condition to return the row in the format `[check, 'OR'|'AND', check, ...]`, where check is `['='|'>'|'<'|'>='|'<='|'<>'|'LIKE', 'column_name', 'value']`
+  * `limit(int $limit)`: limit the number of rows to reutrn
+  * `offset(int $offset)`: receives the number of first rows to don't return
+* the `run` method, which return the rows
 
 ## Samples
 * ```php
-  foreach ($connection->select('posts', ['title']) as $result) {
-      echo $result['title'];
-  }
+  $connection->table('sample')
+  	->select()
+  	->what(['*'])
+  	->run();
   ```
 * ```php
-  # select the post where or
-  # * the title is equal to LATEST
-  # * its title contains the word `searching` and its body contain the word `searching`
-  foreach ($connection->select('posts', ['title', 'body'], [['=', 'title', 'LATEST'], 'OR', ['LIKE', 'title', 'searching'], 'AND', ['LIKE', 'body', 'searching']] as $result) {
-      echo $result['title'];
-      echo $result['body'];
-  }
+  $connection->table('sample')
+  	->select()
+  	->what(['name', 'email'])
+  	->limit(5)
+  	->offset(15)
+  	->run();
   ```
-
-## Antipatterns
-* Don't put the 2<sup>nd</sup> param, or put it with the value `['*']`.
