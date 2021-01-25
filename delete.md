@@ -1,12 +1,13 @@
-The `delete` method is the following:
-```php
-delete(string $table, array $where) : void
-```
-It receives 2 params.  
-**1<sup>st</sup> param** the `table` that you're deleting from.  
-**2<sup>nd</sup> param** the `SQL filter` that you want to use (SQL WHERE).
+The `delete` method delete the rows from a table if a condition is true.  
+It has:
+* the following **required** cascading methods:
+  * `where(array $where)`: receives the delete condition in the format `[check, 'OR'|'AND', check, ...]`, where check is `['='|'>'|'<'|'>='|'<='|'<>'|'LIKE', 'column_name', 'value']`
+* the run method, which delete the rows
 
 ## Samples
 * ```php
-  $connection->delete('posts', [['=', 'title', 'Test']]);
+  $connection->table('test')
+  	->delete()
+  	->where([['=', 'id',  1]])
+  	->run();
   ```
