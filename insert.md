@@ -1,4 +1,5 @@
-The `insert` method insert a row into a table.  
+The `insert` method insert a row into a table.
+
 It has:
 * the following **required** cascading methods:
   * `what(array $what)`: receive the columns to insert the values into
