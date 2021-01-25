@@ -1,4 +1,5 @@
-The `delete` method delete the rows from a table if a condition is true.  
+The `delete` method delete the rows from a table if a condition is true.
+
 It has:
 * the following **required** cascading methods:
   * `where(array $where)`: receives the delete condition in the format `[check, 'OR'|'AND', check, ...]`, where check is `['='|'>'|'<'|'>='|'<='|'<>'|'LIKE', 'column_name', 'value']`
