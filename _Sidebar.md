@@ -12,8 +12,3 @@
   * [truncate](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/truncate)
   * [update](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/update)
 * [SQL injection](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/SQL-injection)
-* [Migrations](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Migrations)
-  * [Binary](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/Binary)
-  * Class
-    * [run](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/run)
-    * [back](https://github.com/TiagoCavalcanteTrindade/Connection/wiki/back)
