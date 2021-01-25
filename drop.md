@@ -1,11 +1,10 @@
-The `drop` method is the following:
-```php
-drop(string $table) : void
-```
-It receives 1 param.  
-**1<sup>st</sup> param** the `table` that you want to delete.
+The `drop` method drop a table.  
+It has:
+* the `run` method, which drop the table
 
 ## Samples
 * ```php
-  $connection->drop('posts');
+  $connection->table('test')
+  	->drop()
+  	->run();
   ```
