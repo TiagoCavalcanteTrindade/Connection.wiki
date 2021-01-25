@@ -1,13 +1,15 @@
-The `insert` method is the following:
-```php
-insert(string $table, array $what, array $values) : void
-```
-It receives 3 params.  
-**1<sup>st</sup> param** the `table` that you're inserting in.  
-**2<sup>nd</sup> param** the `row` that you're inserting in.  
-**3<sup>rd</sup> param** the `values` that you're inserting.
+The `insert` method insert a row into a table.  
+It has:
+* the following **required** cascading methods:
+  * `what(array $what)`: receive the columns to insert the values into
+  * `values(array $values)`: receive the values of the new row *(they'll be inserted into the respective column)*
+* the `run` method, which insert the row
 
 ## Samples
 * ```php
-  $connection->insert('posts', ['title', 'text'], ['foo', 'bar']);
+  $connection->table('sample')
+  	->insert()
+  	->what(['text'])
+  	->values(['Hello, world'])
+  	->run();
   ```
