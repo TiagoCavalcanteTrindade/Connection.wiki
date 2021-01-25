@@ -1,11 +1,10 @@
-The `truncate` method is the following:
-```php
-truncate(string $table) : void
-```
-It receives 1 param.  
-**1<sup>st</sup> param** the `table` that you want to delete all rows.
+The `truncate` method delete all rows from a table.  
+It has:
+* the run method, which delete the rows
 
 ## Samples
 * ```php
-  $connection->truncate('posts');
+  $connection->table('sample')
+  	->truncate()
+  	->run();
   ```
