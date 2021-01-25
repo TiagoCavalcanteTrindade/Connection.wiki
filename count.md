@@ -1,4 +1,5 @@
-The `count` method count one or more columns if they aren't null.  
+The `count` method count one or more columns if they aren't null.
+
 It has:
 * the following **required** cascading methods:
   * `what(array $what)`: set what count *(to count all rows pass `['*']` to this method)*
