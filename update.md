@@ -11,12 +11,12 @@ It has:
   $connection->table('sample')
   	->update()
   	->what([['=', 'text', 'Hello, you']])
-  	->run()
+  	->run();
   ```
 * ```php
   $connection->table('sample')
   	->update()
   	->what([['=', 'name', 'Isabella']])
   	->where([['=', 'name', 'ISABELLA']])
-  	->run()
+  	->run();
   ```
