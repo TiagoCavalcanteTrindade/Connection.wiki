@@ -1,15 +1,25 @@
-The `count` method is the following:
-```php
-count(string $from, array $what = ['*'], array $where = []) : int
-```
-It receives 1 to 3 params.  
-**1<sup>st</sup> param** the `table` that you're counting from.  
-**2<sup>nd</sup> param** what you're counting.  
-**3<sup>rd</sup> param** the `SQL filter` that you want to use (SQL WHERE).
+The `count` method count one or more columns if they aren't null.  
+It has:
+* the following required cascading methods:
+  * `what(array $what)`: set what count *(to count all rows pass `['*']` to this method)*
+  * `run() : int`: return the counted rows
+* the following optional cascading methods:
+  * `where(array $where)`: receives a `if` in the format `[check, 'OR'|'AND', check, ...]`, where check is `['='|'>'|'<'|'>='|'<='|'<>'|'LIKE', 'column_name', 'value']`
 
 ## Samples
 * ```php
-  $connection->count('posts');
+  $connection->table('sample')
+  	->count()
+  	->what(['*'])
+  	->run();
   ```
-## Antipatterns
-* don't put the 2nd param, or put it with the value `['*']`.
+* ```php
+  $connection->table('sample')
+  	->count()
+  	->what(['name'])
+  	->where([
+  		['LIKE', 'name', 'Sophia'],
+  		'OR',
+  		['LIKE', 'name', 'Jacob']]
+  	)->run();
+  ```
