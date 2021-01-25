@@ -1,4 +1,5 @@
-The `select` method return zero or more rows from a table.  
+The `select` method return zero or more rows from a table.
+
 It has:
 * the following **required** cascading methods:
   * `what(array $what)`: receives an array of which columns return
