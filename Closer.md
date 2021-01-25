@@ -10,6 +10,3 @@ Don't forget to put this method before of your file's end.
 * ```php
   $connection->close();
   ```
-
-## Antipatterns
-* If you are using PHP for back-end put this method before of the `echo json_encode($response);` or similar.
