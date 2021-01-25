@@ -4,7 +4,7 @@ It has:
 
 ## Samples
 * ```php
-  $connection->table('test')
+  $connection->table('sample')
   	->drop()
   	->run();
   ```
